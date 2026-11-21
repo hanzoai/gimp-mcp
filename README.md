@@ -2,6 +2,8 @@
 
 # hanzo-gimp-mcp
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/gimp-mcp&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/gimp-mcp&ref=main&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/gimp-mcp&ref=main&action=deploy)
+
 A **clean-room, BSD-3-licensed** bridge that lets external tools drive
 [GIMP](https://www.gimp.org/) 3.0 programmatically.
 
